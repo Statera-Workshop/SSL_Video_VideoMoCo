@@ -1,0 +1,17 @@
+{
+ "name": "sslb_videomoco",
+ "group": "SSL_B",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "probe not below random-init error",
+ "metric": "clip-probe test MSE (speed, yaw rate; std units)",
+ "value": 0.6574,
+ "chance": 0.6285,
+ "first10_loss": 1.71252,
+ "last10_loss": 0.64972,
+ "gpu_h": 0.015,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 10:15",
+ "notes": "VideoMoCo (Pan et al. 2021): MoCo (queue 4096, momentum 0.99, tau 0.1) between two clips of the same sequence position, the query with randomly dropped frames (Workshop: random temporal dropping instead of the adversarial generator); 4000 steps x 32 clips; probe 1333 / 640 clips; seed 777"
+}
